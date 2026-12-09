@@ -23,5 +23,5 @@ No quote\
 
 ## Other fancy stuff
 
-|Heading|Heading but different|
+|Heading|Heading but different|  
 |:---| :---:|---:|
