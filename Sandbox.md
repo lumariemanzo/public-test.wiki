@@ -17,8 +17,8 @@
 *Italics*\
 ~Durchgestrichenertext~\
 `quotecode`\
-No quote\
->quote\
+No quote
+>quote
 
 <ins>very much underlined</ins>
 
