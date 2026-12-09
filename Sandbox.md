@@ -26,5 +26,5 @@ No quote\
 Tabelle
 
 |Heading|Heading but different|  
-| :--- | :---: | ---: |  
+|:---|:---:|---:|  
 |Text|Text|Text|
