@@ -1,5 +1,5 @@
-#Heading
-##Finding keys
+# Heading
+## Finding keys
 
 | upwardsarrow und Geldzeichen  
 \ German: Backslash option and upwardsarrow and 7 OR British Geldzeichen  
