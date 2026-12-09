@@ -7,6 +7,7 @@
 ˜ German: option and upwardsarrow and 8  
 {} British: upwardsarrow and ue or Ausrufezeichen  
 [] British [] ue or Ausrufezeichen  
+~ British und German: Option and N
 
 
 
@@ -14,7 +15,7 @@
 
 **Bold**\
 *Italics*\
-Durchgestrichenertext\
+~Durchgestrichenertext~\
 `quotecode`\
 No quote\
 >quote\
