@@ -25,6 +25,6 @@ No quote\
 
 Tabelle
 
-|Heading|Heading but different|  
-|:---|:---:|---:|  
+|Heading|Heading B|noch eins but different|  
+|:------|:------:|---:|  
 |Text|Text|Text|
