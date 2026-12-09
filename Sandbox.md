@@ -23,8 +23,8 @@ No quote\
 
 ## Other fancy stuff
 
-Tabelle\
+Tabelle
 
-| Heading | Heading but different |  
+|Heading|Heading but different|  
 | :--- | :---: | ---: |  
-|Text|Text|
+|Text|Text|Text|
