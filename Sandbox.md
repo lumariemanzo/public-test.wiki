@@ -3,10 +3,10 @@
 
 | British: 'upwardsarrow und Geldzeichen  
 \ German: option and upwardsarrow and 7 OR British Geldzeichen  
-\# British: option and 3
-˜ German: option and upwardsarrow and 8
-{} British: upwardsarrow and ue or Ausrufezeichen
-[] British [] ue or Ausrufezeichen
+\# British: option and 3  
+˜ German: option and upwardsarrow and 8  
+{} British: upwardsarrow and ue or Ausrufezeichen  
+[] British [] ue or Ausrufezeichen  
 
 
 
