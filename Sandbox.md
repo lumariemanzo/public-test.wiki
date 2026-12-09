@@ -25,5 +25,5 @@ No quote\
 
 
 | Heading | Heading but different |  
-|:---| :---:|---:|  
+| :--- | :---: | ---: |  
 |Text|Text|
